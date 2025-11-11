@@ -1,0 +1,10 @@
+Test File for Azure VM Deployment
+===================================
+
+This is a test file to verify automated deployment works.
+
+If you see this file on your Azure VM in C:\Users\dev-admin\Desktop\test-repo\,
+then the automated deployment is working successfully! ✅
+
+Created: November 11, 2025
+
